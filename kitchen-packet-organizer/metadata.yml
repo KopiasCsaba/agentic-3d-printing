@@ -1,0 +1,28 @@
+name: Parametric Kitchen Packet Organizer
+summary: A slim countertop organizer with rounded compartments for kitchen packets.
+tags: [kitchen, organizer, openscad, parametric]
+description: |
+  I liked the original organizer by w00h but needed to customise it, so I rebuilt it as a parametric model.
+
+  The organizer holds packets upright in a grid of rounded compartments. The default layout has five columns (`columns`) and one row (`rows`). The model is customisable in OpenSCAD. Adjust the outside dimensions (`box_width`, `box_depth`, `box_height`), compartment counts, wall thickness (`wall_thickness`), and floor thickness (`floor_thickness`) to suit your packets.
+
+  Print upright with the compartments open at the top. The Printables release is dedicated to the public domain.
+angles:
+  - {name: three-quarter, camera: [52, 0, 25], source: src/Kitchen_Organizer_New.scad}
+  - {name: compartments, camera: [13, 0, 0], source: src/Kitchen_Organizer_New.scad}
+  - {name: side-profile, camera: [78, 0, 78], source: src/Kitchen_Organizer_New.scad}
+targets:
+  - {name: kitchen-packet-organizer, source: src/Kitchen_Organizer_New.scad}
+source_paths:
+  - models/Kitchen_Organizer_New.scad
+references:
+  - {label: Printables, url: 'https://www.printables.com/model/1712595-parametric-kitchen-packet-organizer'}
+  - {label: Original Kitchen Packet Organizer by w00h, url: 'https://www.printables.com/model/706552-kitchen-packet-organizer'}
+photos:
+  generated:
+    - docs/assets/photos/exported/three-quarter.png
+    - docs/assets/photos/exported/compartments.png
+    - docs/assets/photos/exported/side-profile.png
+  custom:
+    - docs/assets/photos/custom/kitchen-organizer.png
+thumbnail: docs/assets/photos/custom/kitchen-organizer.png

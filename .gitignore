@@ -1,0 +1,7 @@
+/tooling/.venv/
+/tmp/
+__pycache__/
+.DS_Store
+.TODO
+.idea
+*.stl

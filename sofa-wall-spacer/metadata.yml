@@ -1,0 +1,30 @@
+name: Sofa Wall Spacer
+summary: A low-profile floor spacer that keeps a sofa foot at a set distance from the wall.
+tags: [furniture, spacer, parametric, household]
+description: |
+  Our sofa stands in front of a sliding door, and we kept pushing it against the door. This spacer stops that.
+
+  The sofa foot sits in a shallow pocket while a flat arm reaches the wall.
+  The pocket keeps the spacer in place under the foot and the arm sets the gap.
+
+  The model is customisable. The default pocket fits a foot 66 mm (`foot_w`)
+  wide and 66 mm (`foot_d`) deep. It holds the foot 130 mm (`dist_from_wall`)
+  from the wall. Measure the foot first. Print the spacer flat in
+  the supplied orientation.
+angles:
+  - {name: foot-pocket, camera: [46, 0, 20], source: src/sofadi_v4.scad}
+  - {name: top, camera: [0, 0, 0], source: src/sofadi_v4.scad}
+  - {name: low-profile, camera: [75, 0, 35], source: src/sofadi_v4.scad}
+targets:
+  - {name: sofa-wall-spacer, source: src/sofadi_v4.scad}
+source_paths:
+  - models/sofadist/sofadi_v4.scad
+photos:
+  generated:
+    - docs/assets/photos/exported/foot-pocket.png
+    - docs/assets/photos/exported/top.png
+    - docs/assets/photos/exported/low-profile.png
+  custom:
+    - docs/assets/photos/custom/PXL_0.png
+    - docs/assets/photos/custom/PXL_1.png
+thumbnail: docs/assets/photos/custom/PXL_0.png

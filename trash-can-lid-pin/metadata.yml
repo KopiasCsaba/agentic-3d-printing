@@ -1,0 +1,29 @@
+name: Trash Can Lid Replacement Pin
+summary: A glue-in replacement hinge pin for a trash can lid.
+tags: [trash-can, repair, replacement, svg]
+description: |
+  Our trash can lost its pin, so I modelled a new one. Glue it in, or it will not stay in place.
+
+  A replacement for a broken or missing trash can lid hinge pin. The OpenSCAD source
+  revolves the supplied SVG profile to form the pin and its changes in diameter.
+
+  Measure the original part or the opening if you need to adapt the fit.
+  Keep `drawing.svg` next to the OpenSCAD file when rendering.
+angles:
+  - {name: shaft-and-shoulder, camera: [70, 0, 30], source: src/kukapin.scad}
+  - {name: side-profile, camera: [90, 0, 0], source: src/kukapin.scad}
+  - {name: end-view, camera: [12, 0, 30], source: src/kukapin.scad}
+targets:
+  - {name: replacement-pin, source: src/kukapin.scad}
+source_paths:
+  - OLD/models/archive/Kukapin/kukapin.scad
+  - OLD/models/archive/Kukapin/drawing.svg
+photos:
+  generated:
+    - docs/assets/photos/exported/shaft-and-shoulder.png
+    - docs/assets/photos/exported/side-profile.png
+    - docs/assets/photos/exported/end-view.png
+  custom:
+    - docs/assets/photos/custom/PXL_20261203_080258752.jpg
+    - docs/assets/photos/custom/PXL_20261203_080306591.jpg
+thumbnail: docs/assets/photos/custom/PXL_20261203_080258752.jpg

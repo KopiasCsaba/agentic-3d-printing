@@ -1,0 +1,35 @@
+name: Pulltruder Filament Guides
+summary: Four threaded input and output guides for routing filament through a pulltruder setup.
+tags: [filament, pulltruder, m6, workshop, bosl2]
+description: |
+  I made these to make threading the filament into the pulltruder easier.
+
+  Four guide tubes for the input and output positions of a pulltruder.
+  Both pairs are customisable. The hex-head pair has a 2.2 mm (`inner_d`)
+  bore. The standard pair has a 1.85 mm (`inner_d`) bore. Both pairs use
+  the same external metric thread, with different lengths and end geometry
+  for the two positions.
+
+  Choose the pair that fits your hardware. Each variant has its own STL and
+  OpenSCAD source so you can adjust `tube_len` and `inner_d` for your setup.
+angles:
+  - {name: four-guide-layout, camera: [62, 0, 16], source: src/preview.scad}
+  - {name: bore-openings, camera: [28, 0, 15], source: src/preview.scad}
+  - {name: threads-and-heads, camera: [98, 0, 340], source: src/preview.scad}
+targets:
+  - {name: pulltruder-input, source: src/pulltruder_input.scad}
+  - {name: pulltruder-output, source: src/pulltruder_output.scad}
+  - {name: standard-input, source: src/input.scad}
+  - {name: standard-output, source: src/output.scad}
+source_paths:
+  - OLD/models/3dprintertweaks/pulltruder_input.scad
+  - OLD/models/3dprintertweaks/pulltruder_output.scad
+  - OLD/models/3dprintertweaks/input.scad
+  - OLD/models/3dprintertweaks/output.scad
+photos:
+  generated:
+    - docs/assets/photos/exported/four-guide-layout.png
+    - docs/assets/photos/exported/bore-openings.png
+    - docs/assets/photos/exported/threads-and-heads.png
+  custom: []
+thumbnail: docs/assets/photos/exported/four-guide-layout.png

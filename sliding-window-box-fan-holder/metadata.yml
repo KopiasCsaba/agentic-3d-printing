@@ -1,0 +1,32 @@
+name: Sliding-Window Box Fan Holder
+summary: A notched rail hook and a slotted corner support for positioning a box fan in a sliding window.
+tags: [window, box-fan, bracket, parametric]
+description: |
+  I have two box fans and wanted better ventilation in the rooms with sliding windows.
+
+  This set pairs an S-shaped rail hook with a slotted support for the fan
+  corner. The hook has a notched tip. The corner support is customisable.
+  The default cavity measures 48.6 mm (`cavity_w`) across, 30 mm (`cavity_h`)
+  along the slot, and 20 mm (`cavity_d`) vertically. Use `mirror_x` and
+  `mirror_y` to adapt the support to the opposite orientation.
+
+  Measure the window rail and fan corner before printing. The preview places
+  the pieces side by side so both profiles are visible.
+angles:
+  - {name: hook-and-corner-support, camera: [56, 0, 20], source: src/preview.scad}
+  - {name: notch-and-slot, camera: [20, 0, 25], source: src/preview.scad}
+  - {name: corner-cavity, camera: [115, 0, 215], source: src/preview.scad}
+targets:
+  - {name: notched-rail-hook, source: src/s_hook.scad}
+  - {name: corner-support, source: src/fentitarto.scad}
+source_paths:
+  - models/ventillatorablakbantarto/s_hook.scad
+  - models/ventillatorablakbantarto/fentitarto.scad
+photos:
+  generated:
+    - docs/assets/photos/exported/hook-and-corner-support.png
+    - docs/assets/photos/exported/notch-and-slot.png
+    - docs/assets/photos/exported/corner-cavity.png
+  custom:
+    - docs/assets/photos/custom/PXL_0.png
+thumbnail: docs/assets/photos/custom/PXL_0.png

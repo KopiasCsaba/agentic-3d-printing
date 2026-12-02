@@ -1,0 +1,40 @@
+name: Small Shelf Bracket with Snap-In Screw Cover
+summary: A grooved shelf bracket paired with a flush snap-in cover that conceals the fasteners.
+tags: [shelf, bracket, snap-fit, fasteners]
+description: |
+  I used these brackets to add extra shelves inside a cabinet.
+
+  A snap-in plate hides the fasteners in a corner bracket. The cover and
+  grooves are customisable and default to a 15 mm (`size`) bracket. Ridges
+  in the cover engage the grooves. A small pry notch lets you remove the
+  plate to reach the screws.
+
+  Print one grooved bracket and one cover. The cover exports with its visible
+  face set down on the print bed. `src/bracket_with_cover.scad` builds both parts directly.
+  Change `size` to resize the bracket and cover together. The original
+  `Bracket 15mm.stl` is retained as a dimensional reference. Its author and
+  redistribution terms are unknown.
+
+  Use it at your own risk, make sure you know what you are doing before putting load on a 3D printed part.
+angles:
+  - {name: bracket-and-cover, camera: [58, 0, 23], source: src/bracket_with_cover.scad, defines: {part: exploded}}
+  - {name: bracket-side, camera: [86, 0, 70], source: src/bracket_with_cover.scad, defines: {part: exploded}}
+  - {name: mounting-faces, camera: [60, 0, 205], source: src/bracket_with_cover.scad, defines: {part: exploded}}
+targets:
+  - name: grooved-bracket
+    source: src/bracket_with_cover.scad
+    defines: {part: bracket}
+  - name: snap-in-cover
+    source: src/bracket_with_cover.scad
+    defines: {part: cover}
+source_paths:
+  - models/shelfbracket/bracket_with_cover.scad
+  - models/shelfbracket/Bracket 15mm.stl
+photos:
+  generated:
+    - docs/assets/photos/exported/bracket-and-cover.png
+    - docs/assets/photos/exported/bracket-side.png
+    - docs/assets/photos/exported/mounting-faces.png
+  custom:
+    - docs/assets/photos/custom/PXL_0.png
+thumbnail: docs/assets/photos/custom/PXL_0.png

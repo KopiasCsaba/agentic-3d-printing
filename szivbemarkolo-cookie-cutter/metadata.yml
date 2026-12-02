@@ -1,0 +1,25 @@
+name: Szívbemarkoló Cookie Cutter and Excavator Stamp
+summary: A heart-shaped cookie cutter with a separate excavator stamp and a Hungarian pun.
+tags: [cookie-cutter, excavator, stamp, baking, Hungarian]
+description: |
+  I made this one just for fun.
+
+  The cutter outlines a heart and the separate stamp presses an excavator into the dough. The name Szívbemarkoló is a Hungarian pun that plays on the word for an excavator.
+
+  Export the cutter and stamp separately. The editable profiles are in the bundled layered DXF. Keep it alongside the OpenSCAD file when editing the model.
+
+  Use at your own risk, not all 3D printers and not all filaments are suitable for food grade printing.
+angles:
+  - {name: cutter-and-stamp, camera: [31, 0, 17], source: src/CookieCutter2.scad, defines: {part: assembly}}
+  - {name: silhouette, camera: [0, 0, 0], source: src/CookieCutter2.scad, defines: {part: assembly}}
+  - {name: cutting-edge, camera: [66, 0, 195], source: src/CookieCutter2.scad, defines: {part: assembly}}
+targets:
+  - {name: heart-cutter, source: src/CookieCutter2.scad, defines: {part: cutter}}
+  - {name: excavator-stamp, source: src/CookieCutter2.scad, defines: {part: stamp}}
+photos:
+  generated:
+    - docs/assets/photos/exported/cutter-and-stamp.png
+    - docs/assets/photos/exported/silhouette.png
+    - docs/assets/photos/exported/cutting-edge.png
+  custom: []
+thumbnail: docs/assets/photos/exported/cutter-and-stamp.png

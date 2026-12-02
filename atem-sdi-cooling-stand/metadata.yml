@@ -1,0 +1,29 @@
+name: ATEM SDI Extreme ISO Cooling Stand
+summary: A tilted desktop stand with end-mounted fans and a lengthwise airflow tunnel.
+tags: [ATEM, video-production, stand, fan, cooling, PETG]
+description: |
+  I made this for my church. The ATEM sits in a partly enclosed space, and I wanted to be sure it gets enough airflow so it does not overheat.
+
+  By default, the two mirrored supports hold a Blackmagic ATEM SDI Extreme ISO 20 mm (`LIFT_FRONT`) above the desk at the front and 40 mm (`LIFT_BACK`) at the rear. A 120 mm (`FAN`) fan at each short end directs air through the open channel under the switcher. The model is customisable in OpenSCAD.
+
+  Print one left and one right support on their flat outer faces.
+
+  An optional M8 (`ROD_D`) threaded rod, 408 mm (`ROD_LEN`) long, keeps the two supports separated. Use four nuts and four washers. Fit the rod and both fans before setting the switcher on the ledges. The fan bases also keep the assembled stand from tipping.
+
+  The previews show reference geometry for the switcher, fans, and hardware. Measure the real equipment before using the stand. I have not tested the cooling performance or the printed fit yet.
+angles:
+  - {name: assembled, camera: [64, 0, 327], source: src/assembly.scad, defines: {PART: assembly}}
+  - {name: airflow-channel, camera: [82, 0, 69], source: src/assembly.scad, defines: {PART: assembly}}
+  - {name: top, camera: [24, 0, 15], source: src/assembly.scad, defines: {PART: assembly}}
+targets:
+  - {name: left-side-stand, source: src/assembly.scad, defines: {PART: fan_frame_L}}
+  - {name: right-side-stand, source: src/assembly.scad, defines: {PART: fan_frame_R}}
+source_paths:
+  - models/atem/atem_sdi_stand/assembly.scad
+photos:
+  generated:
+    - docs/assets/photos/exported/assembled.png
+    - docs/assets/photos/exported/airflow-channel.png
+    - docs/assets/photos/exported/top.png
+  custom: []
+thumbnail: docs/assets/photos/exported/assembled.png

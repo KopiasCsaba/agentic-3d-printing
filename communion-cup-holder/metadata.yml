@@ -1,0 +1,26 @@
+name: Two-Cup Communion Holder
+summary: A wall-mounted bracket with two rounded openings for small communion cups.
+tags: [communion, cup-holder, wall-mount, organizer, parametric]
+description: |
+  The pulpit at our church needed a holder for the small cups of communion wine.
+
+  The T-shaped bracket holds two small communion cups that hang through its horizontal arm. The default openings are 24.5 mm (`cup_d`) in diameter and 40 mm (`cup_spacing`) apart on centre. Four countersunk 4.5 mm (`screw_d`) clearance holes let you fasten the back plate to a suitable board with flat-head screws.
+
+  The model is customisable in OpenSCAD. Measure the cup where it will rest against the rounded openings, then adjust the hole diameter and spacing as needed.
+angles:
+  - {name: mounted-view, camera: [52, 0, 214], source: src/cup_holder_v2.scad}
+  - {name: cup-openings, camera: [15, 0, 170], source: src/cup_holder_v2.scad}
+  - {name: arm-profile, camera: [85, 0, 95], source: src/cup_holder_v2.scad}
+targets:
+  - {name: two-cup-holder, source: src/cup_holder_v2.scad}
+source_paths:
+  - models/cup/cup_holder_v2.scad
+photos:
+  generated:
+    - docs/assets/photos/exported/mounted-view.png
+    - docs/assets/photos/exported/cup-openings.png
+    - docs/assets/photos/exported/arm-profile.png
+  custom:
+    - docs/assets/custom/PXL_0.png
+    - docs/assets/custom/PXL_20260317_165414006.jpg
+thumbnail: docs/assets/custom/PXL_20260317_165414006.jpg

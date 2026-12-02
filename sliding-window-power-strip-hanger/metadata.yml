@@ -1,0 +1,30 @@
+name: Sliding-Window Power Strip Hanger
+summary: A rail hook with a mushroom peg for hanging a power strip by its existing keyhole slot.
+tags: [window, hook, power-strip, keyhole]
+description: |
+  I wanted to hang an IKEA power strip at the bottom of the window.
+
+  The U-shaped hook slips over a sliding-window rail. Its mushroom-head peg
+  fits a keyhole mounting slot on the power strip, letting the power strip
+  hang from the rail.
+
+  The model is customisable. The default peg has an 8.4 mm (`head_d`) head,
+  a 4.5 mm (`neck_d`) neck, and a 3.5 mm (`neck_len`) gap under the head.
+  Compare those dimensions with the power strip keyhole and check the hook against
+  the window rail before printing.
+angles:
+  - {name: peg-and-hook, camera: [56, 0, 36], source: src/s_hook_for_socket.scad}
+  - {name: rail-profile, camera: [0, 0, 90], source: src/s_hook_for_socket.scad}
+  - {name: peg-side, camera: [85, 0, 90], source: src/s_hook_for_socket.scad}
+targets:
+  - {name: socket-hanger, source: src/s_hook_for_socket.scad}
+source_paths:
+  - models/ventillatorablakbantarto/s_hook_for_socket.scad
+photos:
+  generated:
+    - docs/assets/photos/exported/peg-and-hook.png
+    - docs/assets/photos/exported/rail-profile.png
+    - docs/assets/photos/exported/peg-side.png
+  custom:
+    - docs/assets/photos/custom/PXL_0.png
+thumbnail: docs/assets/photos/custom/PXL_0.png

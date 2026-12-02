@@ -1,0 +1,25 @@
+name: Draining Foot Riser
+summary: A furniture-foot spacer for a sloped floor with a drain hole and groove for standing water.
+tags: [bathroom, furniture, spacer, drainage, repair]
+description: |
+  In our bathroom, the tiles between the bathtub and the wall slope so that water runs off, which makes it hard to stand a shelf there. I made this riser to keep the shelf level.
+
+  Place this riser under a shelf foot where a sloped floor leaves one foot low. The default pocket accepts a nominal foot 35 mm (`leg_w`) wide by 18 mm (`leg_d`) deep and raises it by 14 mm (`lift_height`). The model is customisable in OpenSCAD. Water can escape through the center hole and the cross groove underneath.
+
+  Anchor the furniture to the wall with a suitable furniture anchor. Check that the foot sits firmly and the furniture is stable before loading it. Be careful and use at your own risk.
+angles:
+  - {name: foot-pocket, camera: [48, 0, 34], source: src/labtarto_v2.scad}
+  - {name: drain-hole, camera: [0, 0, 0], source: src/labtarto_v2.scad}
+  - {name: underside-groove, camera: [149, 0, 38], source: src/labtarto_v2.scad}
+targets:
+  - {name: shelf-foot-riser, source: src/labtarto_v2.scad}
+source_paths:
+  - models/20260413_furdoszobaiszekrenypolctalp/labtarto_v2.scad
+photos:
+  generated:
+    - docs/assets/photos/exported/foot-pocket.png
+    - docs/assets/photos/exported/drain-hole.png
+    - docs/assets/photos/exported/underside-groove.png
+  custom:
+    - docs/assets/photos/custom/Shelf Foot.png
+thumbnail: docs/assets/photos/custom/Shelf Foot.png

@@ -1,0 +1,33 @@
+name: Bathroom Shelf Rod Socket
+summary: A compact underside rod socket with a threaded cone and side release.
+tags: [bathroom, shelf, rod, socket, hardware, PETG]
+description: |
+  I built a shelf in our bathroom and needed something to hold up its corner. I used a plain mop handle as the rod, because it is thin yet handles the compression the shelf puts on it without trouble.
+
+  The socket fits a 23.5 mm (`rod_d`) rod by default. The model is
+  customisable in OpenSCAD. The threaded cone retains the rod. Unscrew
+  the cone to remove the rod sideways.
+
+  Print one base, with or without the internal countersunk holes, and one
+  matching cone. For the screw-mounted base, install the screws with the rod
+  and cone removed so the screw heads can sit flush.
+angles:
+  - {name: socket-and-cone, camera: [57, 0, 23], source: src/underside_socket_v3.scad, defines: {explode_distance: 44}}
+  - {name: threads-and-seat, camera: [39, 0, 174], source: src/underside_socket_v3.scad, defines: {explode_distance: 44}}
+  - {name: side-release-slot, camera: [83, 0, 0], source: src/underside_socket_v3.scad, defines: {explode_distance: 44}}
+targets:
+  - {name: socket-base, source: src/underside_socket_v3.scad, defines: {part: base, mounting_screws: false}}
+  - {name: socket-base-with-screw-holes, source: src/underside_socket_v3.scad, defines: {part: base, mounting_screws: true}}
+  - {name: threaded-cone, source: src/underside_socket_v3.scad, defines: {part: cone}}
+source_paths:
+  - models/20261103_BathroomShelf/underside_socket_v3.scad
+photos:
+  generated:
+    - docs/assets/photos/exported/socket-and-cone.png
+    - docs/assets/photos/exported/threads-and-seat.png
+    - docs/assets/photos/exported/side-release-slot.png
+  custom:
+    - docs/assets/photos/custom/PXL_0_20261202_153419692.jpg
+    - docs/assets/photos/custom/PXL_20261126_112353558.jpg
+    - docs/assets/photos/custom/PXL_20261126_112412048.jpg
+thumbnail: docs/assets/photos/custom/PXL_0_20261202_153419692.jpg

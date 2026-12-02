@@ -1,0 +1,22 @@
+name: NEMA 17 Vertical Motor Holder
+summary: A base-mounted sleeve for a vertically oriented NEMA 17 stepper motor, with a front cable opening.
+tags: [NEMA-17, stepper, motor, mount, pulltruder, parametric]
+description: |
+  I designed this for a custom pulltruder that I never ended up building. I finished the model anyway, so here it is in case someone can use it.
+
+  Designed for a pulltruder build, the holder seats a NEMA 17 motor with its shaft vertical. In the customisable model, the default motor width is 42 mm (`motor_sz`), the sleeve is 38 mm (`sleeve_h`) tall, and the base flange has 4.5 mm (`mount_d`) clearance holes along its left, right, and rear edges. The sleeve has a front connector cutout.
+angles:
+  - {name: connector-and-base, camera: [57, 0, 332], source: src/nema17_vertical_holder_v3.scad}
+  - {name: motor-pocket, camera: [17, 0, 12], source: src/nema17_vertical_holder_v3.scad}
+  - {name: front, camera: [88, 0, 0], source: src/nema17_vertical_holder_v3.scad}
+targets:
+  - {name: vertical-motor-holder, source: src/nema17_vertical_holder_v3.scad}
+source_paths:
+  - models/filamentkeszites/pulltruderparts/nema17_vertical_holder_v3.scad
+photos:
+  generated:
+    - docs/assets/photos/exported/connector-and-base.png
+    - docs/assets/photos/exported/motor-pocket.png
+    - docs/assets/photos/exported/front.png
+  custom: []
+thumbnail: docs/assets/photos/exported/connector-and-base.png

@@ -1,0 +1,29 @@
+name: Umbrella Base Fill Plug
+summary: A tapered replacement plug for the fill opening of a water-fillable outdoor umbrella base.
+tags: [garden, umbrella, replacement, parametric]
+description: |
+  The sun broke down the original plug, so I modelled a new one.
+
+  This replacement fits the fill opening of a water-fillable outdoor umbrella
+  base. A shallow tapered body grips the opening, while the wider cap covers
+  the surrounding rim.
+
+  The model is customisable. The defaults use a 44.3 mm (`Int_PD`) opening
+  dimension and a 50.3 mm (`Cap_D`) cap diameter. Measure the opening with
+  calipers before printing. The plug is a press fit.
+angles:
+  - {name: press-fit-underside, camera: [120, 0, 30], source: src/hole_plug.scad}
+  - {name: cap, camera: [50, 0, 30], source: src/hole_plug.scad}
+  - {name: side-profile, camera: [90, 0, 0], source: src/hole_plug.scad}
+targets:
+  - {name: fill-plug, source: src/hole_plug.scad}
+source_paths:
+  - models/viztartalyplug/hole_plug.scad
+photos:
+  generated:
+    - docs/assets/photos/exported/press-fit-underside.png
+    - docs/assets/photos/exported/cap.png
+    - docs/assets/photos/exported/side-profile.png
+  custom:
+    - docs/assets/photos/custom/PXL_0.png
+thumbnail: docs/assets/photos/custom/PXL_0.png

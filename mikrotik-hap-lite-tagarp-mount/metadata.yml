@@ -1,0 +1,27 @@
+name: MikroTik hAP lite Mount for an IKEA TÅGARP Lamp
+summary: A snap-on mount that holds a MikroTik hAP lite router on an IKEA TÅGARP lamp pole.
+tags: [mikrotik, router, ikea-tagarp, pole-mount, snap-fit]
+description: |
+  My MikroTik router has a SIM card in it, so it needs good reception, and the Wi-Fi also works better when the router is not on the floor behind the sofa. We had a lamp in that corner, so I made this holder to put the router on its pole. The router is far less obtrusive now, and the cables are a lot tidier.
+
+  The mount clips onto the lamp pole and holds the router vertically. A
+  ledge supports the router. The back windows let a zip tie pass around
+  the pole behind it.
+
+  The default snap ring fits a 12.9 mm (`pipe_d`) pole. The model
+  is customisable in OpenSCAD. Check the diameter of your lamp pole and
+  the router housing before printing.
+angles:
+  - {name: cradle-and-pole-clip, camera: [48, 0, 220], source: src/mikrotik_hap_clip.scad}
+  - {name: tie-windows, camera: [63, 0, 112], source: src/mikrotik_hap_clip.scad}
+  - {name: snap-ring-profile, camera: [0, 0, 15], source: src/mikrotik_hap_clip.scad}
+targets:
+  - {name: router-pole-mount, source: src/mikrotik_hap_clip.scad}
+photos:
+  generated:
+    - docs/assets/photos/exported/cradle-and-pole-clip.png
+    - docs/assets/photos/exported/tie-windows.png
+    - docs/assets/photos/exported/snap-ring-profile.png
+  custom:
+    - docs/assets/photos/custom/PXL_0.png
+thumbnail: docs/assets/photos/custom/PXL_0.png

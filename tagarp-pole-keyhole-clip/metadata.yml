@@ -1,0 +1,24 @@
+name: TÅGARP Pole Clip with Keyhole Peg
+summary: A snap-on clip sized for the IKEA TÅGARP lamp pole with a peg for a keyhole mounting slot.
+tags: [IKEA, TÅGARP, lamp, clip, keyhole, parametric]
+description: |
+  I made this to hang an IKEA power strip on our TÅGARP lamp.
+
+  The clip snaps around the lamp pole and carries a mushroom-shaped mounting peg for a compatible keyhole slot. The backing pad supports the item against the pole. The model is customisable. The default pole diameter is 12.9 mm (`pipe_d`), and the peg head and neck measure 8.4 mm (`head_d`) and 4.5 mm (`neck_d`) respectively.
+angles:
+  - {name: three-quarter, camera: [52, 0, 34], source: src/pipe_peg_clip.scad}
+  - {name: clip-profile, camera: [0, 0, 0], source: src/pipe_peg_clip.scad}
+  - {name: keyhole-peg, camera: [80, 0, 213], source: src/pipe_peg_clip.scad}
+targets:
+  - {name: pipe-peg-clip, source: src/pipe_peg_clip.scad}
+source_paths:
+  - models/konnektortarto/pipe_peg_clip.scad
+photos:
+  generated:
+    - docs/assets/photos/exported/three-quarter.png
+    - docs/assets/photos/exported/clip-profile.png
+    - docs/assets/photos/exported/keyhole-peg.png
+  custom:
+    - docs/assets/photos/custom/PXL_0.png
+    - docs/assets/photos/custom/PXL_1.png
+thumbnail: docs/assets/photos/custom/PXL_0.png

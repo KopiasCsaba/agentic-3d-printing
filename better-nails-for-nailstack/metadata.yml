@@ -1,0 +1,30 @@
+name: Better Nails for NailStack - Nail Balancing Game
+summary: Two-piece nails that print flat without supports for the NailStack balancing game.
+tags: [nailstack, balancing-game, puzzle, openscad, parametric]
+description: |
+  The original nails were hard to print cleanly and efficiently, so I split each nail into a separate shaft and head.
+
+  Each nail has a square shaft and a round head with a matching recess. The plate lays both parts flat for support-free printing. Press the end of each shaft into a head after printing. Add a small amount of glue if the fit is loose. Use the stand from the original NailStack game.
+
+  The model is customisable in OpenSCAD. The plate contains 15 pairs (`nail_count`) by default. Adjust the shaft length (`nail_length`), shaft width (`nail_body_w`), and per-side clearance (`hole_clearance`) to tune the fit. The Printables release is dedicated to the public domain.
+angles:
+  - {name: print-plate, camera: [18, 0, 0], source: src/nails_twopart.scad}
+  - {name: shafts-and-heads, camera: [55, 0, 32], source: src/nails_twopart.scad}
+  - {name: head-recesses, camera: [38, 0, 160], source: src/nails_twopart.scad}
+targets:
+  - {name: nailstack-print-plate, source: src/nails_twopart.scad}
+source_paths:
+  - models/balancing-10-nails-puzzle-model_files/x/nails_twopart.scad
+references:
+  - {label: Printables, url: 'https://www.printables.com/model/1717676-better-nails-for-nailstack-nail-balancing-game'}
+  - {label: Original NailStack game and stand, url: 'https://www.printables.com/model/1569269-nailstack-nail-balancing-game'}
+photos:
+  generated:
+    - docs/assets/photos/exported/print-plate.png
+    - docs/assets/photos/exported/shafts-and-heads.png
+    - docs/assets/photos/exported/head-recesses.png
+  custom:
+    - docs/assets/photos/custom/PXL_20260511_122703317.jpg
+    - docs/assets/photos/custom/PXL_20260511_123841602.jpg
+    - docs/assets/photos/custom/PXL_20260511_123852734.jpg
+thumbnail: docs/assets/photos/custom/PXL_20260511_122703317.jpg

@@ -1,0 +1,36 @@
+name: Snap-On Shelf for a Plant Stand
+summary: A lower shelf in two sizes that snaps onto a wrought-iron plant stand's X-brace.
+tags: [plant-stand, shelf, lattice, clip, household, parametric]
+description: |
+  I wanted an extra shelf on the lower cross-brace of our metal plant stand.
+
+  The underside clips follow the two crossed rods at their different heights, while notches clear the stand legs.
+
+  Both models are customisable. The small model fits a 190 mm (`leg_gap`) gap between neighboring legs. The large model fits a 235 mm (`leg_gap`) gap and trims the outline for a nominal 256 mm (`bed_side`) print bed. Measure the gap, brace rods, and leg diameters to choose a model and adjust its fit.
+
+  Place the smooth top face on the print bed so the ribs and clips grow upwards.
+angles:
+  - {name: large-lattice, camera: [34, 0, 25], source: src/shelf_larger.scad, defines: {print_ready: false}}
+  - {name: large-top-pattern, camera: [0, 0, 0], source: src/shelf_larger.scad, defines: {print_ready: false}}
+  - {name: large-underside-clips, camera: [137, 0, 27], source: src/shelf_larger.scad, defines: {print_ready: false}}
+  - {name: small-lattice, camera: [34, 0, 25], source: src/shelf.scad}
+  - {name: small-top-pattern, camera: [0, 0, 0], source: src/shelf.scad}
+  - {name: small-underside-clips, camera: [137, 0, 27], source: src/shelf.scad}
+targets:
+  - {name: shelf-small, source: src/shelf.scad}
+  - {name: shelf-large, source: src/shelf_larger.scad}
+source_paths:
+  - models/kispolc_allvanyra/shelf.scad
+  - models/kispolc_allvanyra/shelf_larger.scad
+photos:
+  generated:
+    - docs/assets/photos/exported/large-lattice.png
+    - docs/assets/photos/exported/large-top-pattern.png
+    - docs/assets/photos/exported/large-underside-clips.png
+    - docs/assets/photos/exported/small-lattice.png
+    - docs/assets/photos/exported/small-top-pattern.png
+    - docs/assets/photos/exported/small-underside-clips.png
+  custom:
+    - docs/assets/photos/custom/Large 1.png
+    - docs/assets/photos/custom/Large 2.png
+thumbnail: docs/assets/photos/custom/Large 1.png

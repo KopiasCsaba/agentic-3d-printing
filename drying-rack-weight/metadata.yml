@@ -1,0 +1,31 @@
+name: Drying Rack Weight
+summary: A bracket that uses a water bottle to weigh down a folding drying rack.
+tags: [drying-rack, repair, brace, ratchet, household]
+description: |
+  The wind in our garden is often strong enough to tip over the drying rack, so I needed a stable way to weigh it down. I first used a bag of rocks, but the sun broke the bag down and I had to keep replacing it. A water bottle lasts much longer.
+
+  A printed cradle and toothed strap brace the corner of a folding drying rack. The cradle guides the strap through two buckles, and a preloaded pawl holds the selected position.
+
+  The default cradle fits a bottle 193 mm (`bottle_diameter`) in diameter. The model is customisable in OpenSCAD.
+
+  You can use mouse ears to keep the strap down on the print bed.
+angles:
+  - {name: assembled, camera: [45, 0, 40], source: src/teregetotarto-v6.scad, defines: {part: assembly}}
+  - {name: top, camera: [0, 0, 0], source: src/teregetotarto-v6.scad, defines: {part: assembly}}
+  - {name: ratchet-profile, camera: [73, 0, 222], source: src/teregetotarto-v6.scad, defines: {part: assembly}}
+targets:
+  - {name: cradle, source: src/teregetotarto-v6.scad, defines: {part: cradle}}
+  - {name: strap, source: src/teregetotarto-v6.scad, defines: {part: strap}}
+  - {name: print-plate, source: src/teregetotarto-v6.scad, defines: {part: plate}}
+  - {name: fit-coupon, source: src/teregetotarto-v6.scad, defines: {part: coupon}}
+source_paths:
+  - models/teregetotarto/teregetotarto-v6.scad
+photos:
+  generated:
+    - docs/assets/photos/exported/assembled.png
+    - docs/assets/photos/exported/top.png
+    - docs/assets/photos/exported/ratchet-profile.png
+  custom:
+    - docs/assets/photos/custom/PXL_A.png
+    - docs/assets/photos/custom/PXL_X.png
+thumbnail: docs/assets/photos/custom/PXL_A.png

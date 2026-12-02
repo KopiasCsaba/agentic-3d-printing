@@ -1,0 +1,29 @@
+name: Bathroom Bin Wall Clip
+summary: A small wall clip for a bathroom bin, installed with double-sided tape.
+tags: [bathroom, trash-can, mounting, tape]
+description: |
+  I needed something to hold our bathroom bin against the wall, and this was the simple solution.
+
+  A stepped holder with a flat back for double-sided tape. The model is
+  customisable. The lip sits 4.5 mm (`baseToTrash`) from the mounting face
+  by default.
+
+  Check that the bin fits the clip. Clean and dry the wall surface before
+  applying tape, and follow the tape manufacturer's surface and load guidance.
+angles:
+  - {name: mounting-pad-and-lip, camera: [58, 0, 30], source: src/fszkt.scad}
+  - {name: side-profile, camera: [90, 0, 90], source: src/fszkt.scad}
+  - {name: back, camera: [135, 0, 30], source: src/fszkt.scad}
+targets:
+  - {name: wall-clip, source: src/fszkt.scad}
+source_paths:
+  - OLD/models/archive/FurdoszobaiKukatarto/fszkt.scad
+photos:
+  generated:
+    - docs/assets/photos/exported/mounting-pad-and-lip.png
+    - docs/assets/photos/exported/side-profile.png
+    - docs/assets/photos/exported/back.png
+  custom:
+    - docs/assets/photos/custom/PXL_0.png
+    - docs/assets/photos/custom/PXL_1.png
+thumbnail: docs/assets/photos/custom/PXL_0.png

@@ -1,0 +1,24 @@
+name: Foot-Operated Door Pull
+summary: A low-profile under-door plate with a rounded toe knob for pulling a door open with your foot.
+tags: [door, hands-free, foot-pull, hardware, parametric]
+description: |
+  Our bathroom door is hard to open when you are carrying the baby. With this pull you can open it with your foot.
+
+  The plate screws to the underside of a door, and the exposed arm carries a rounded knob that a toe can grip.
+
+  The default plate assumes 3.5 mm (`under_door_clearance`) of under-door clearance and reserves 1 mm (`floor_running_gap`) as a running gap. Four countersunk 3.4 mm (`screw_hole_diameter`) clearance holes accept flat-head screws. The plate, clearance, and mounting pattern are customisable in OpenSCAD. Check the floor gap across the door's full swing, and print with the floor-facing surface on the bed.
+angles:
+  - {name: three-quarter, camera: [62, 0, 25], source: src/door-foot-opener.scad}
+  - {name: mounting-pattern, camera: [0, 0, 0], source: src/door-foot-opener.scad}
+  - {name: floor-clearance, camera: [90, 0, 0], source: src/door-foot-opener.scad}
+targets:
+  - {name: door-pull, source: src/door-foot-opener.scad}
+source_paths:
+  - models/20261102_doorfootopener/door-foot-opener.scad
+photos:
+  generated:
+    - docs/assets/photos/exported/three-quarter.png
+    - docs/assets/photos/exported/mounting-pattern.png
+    - docs/assets/photos/exported/floor-clearance.png
+  custom: []
+thumbnail: "docs/assets/photos/exported/three-quarter.png"

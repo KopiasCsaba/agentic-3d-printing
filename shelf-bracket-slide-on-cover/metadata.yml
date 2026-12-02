@@ -1,0 +1,29 @@
+name: Shelf Bracket with Slide-On Cover
+summary: A wall bracket with a snap-on cover that hides the wall and shelf screws.
+tags: [bathroom, shelf, bracket, hardware, PETG]
+description: |
+  I made these brackets for a shelf in our bathroom.
+
+  The model is customisable. By default, the bracket extends 50 mm (`L`)
+  under the shelf and 50 mm (`H`) down the wall.
+
+  Print one bracket and one cover. The bracket exports on its side and the
+  cover exports with its visible face on the print bed. The cover slides
+  toward the wall and its peg seats in the wall-screw counterbore.
+angles:
+  - {name: bracket-and-cover, camera: [63, 0, 125], source: src/preview.scad}
+  - {name: mounting-faces, camera: [63, 0, 220], source: src/preview.scad}
+  - {name: side-profile, camera: [87, 0, 0], source: src/preview.scad}
+targets:
+  - {name: wall-bracket, source: src/bracket50.scad, defines: {part: bracket}}
+  - {name: snap-on-cover, source: src/bracket50.scad, defines: {part: cover}}
+source_paths:
+  - models/20261103_BathroomShelf/bracket50.scad
+thumbnail: docs/assets/photos/custom/img.png
+photos:
+  generated:
+    - docs/assets/photos/exported/bracket-and-cover.png
+    - docs/assets/photos/exported/mounting-faces.png
+    - docs/assets/photos/exported/side-profile.png
+  custom:
+    - docs/assets/photos/custom/img.png

@@ -1,0 +1,41 @@
+name: Dual Zero-Gravity Chair Carrier
+summary: A bolt-together grip for carrying two folded zero-gravity chairs with one hand.
+tags: [outdoors, beach, chair, carrier, parametric, PETG]
+description: |
+  Carrying everything to the beach was hard with both hands full of chairs. With this carrier I have a hand free for the umbrellas :)
+
+  It carries two folded "zero-gravity chairs" in one hand. Two identical snap-on yokes capture a tube from each chair. A rounded grip connects the yokes using two bolts and washers.
+
+  The model is customisable. The defaults fit 22.5 mm (`tube_diameter`) tubes spaced 44 mm (`tube_centres`) centre to centre. Use M8 (`thread_diameter`) bolts that are 40 mm (`bolt_length`) long with the default model.
+  Measure the actual tubes, check clearance around fabric and moving hardware, and print the snap and thread fit samples first. Print two yokes and one grip for the assembly.
+
+  I have not measured how much load the carrier holds. Keep the chairs restrained by their original folding hardware and test the complete assembly near the ground before carrying it.
+
+  Notes:
+  * I have set sparse infill density to 100% on the clamp parts as you can see on the photos.
+  * Just for fun i have added some texture to the middle part with [bumpmesh.com](https://bumpmesh.com), but recent orca slicer can do similar now i think as well.
+  * If i were printing it again, i'd print a less thick grip part, as this turned out to be a bit thick, its not as easy to hold due to that. So feel free to adjust.
+angles:
+  - {name: assembled, camera: [65, 0, 35], source: src/carrier.scad, defines: {part: assembly}}
+  - {name: side, camera: [88, 0, 0], source: src/carrier.scad, defines: {part: assembly}}
+  - {name: snap-yokes, camera: [76, 0, 108], source: src/carrier.scad, defines: {part: assembly}}
+targets:
+  - {name: yoke, source: src/carrier.scad, defines: {part: yoke}}
+  - {name: grip, source: src/carrier.scad, defines: {part: grip}}
+  - {name: snap-fit-coupon, source: src/carrier.scad, defines: {part: coupon}}
+  - {name: thread-fit-coupon, source: src/thread-fit.scad}
+source_paths:
+  - models/zerogravitycarrier/carrier.scad
+  - models/zerogravitycarrier/thread-fit.scad
+photos:
+  generated:
+    - docs/assets/photos/exported/assembled.png
+    - docs/assets/photos/exported/side.png
+    - docs/assets/photos/exported/snap-yokes.png
+  custom:
+    - docs/assets/photos/custom/PXL_0.png
+    - docs/assets/photos/custom/PXL_1.png
+    - docs/assets/photos/custom/PXL_10.png
+    - docs/assets/photos/custom/PXL_11.png
+    - docs/assets/photos/custom/PXL_2.png
+thumbnail: docs/assets/photos/custom/PXL_0.png

@@ -1,0 +1,25 @@
+name: Shelf Hook
+summary: A parametric clip-on hook that hangs from a bathroom shelf edge and holds up a small extra shelf without screws.
+tags: [bathroom, shelf, hook, clip, PETG, parametric]
+description: |
+  I made this hook to hang a small extra shelf from the edge of a bigger bathroom shelf.
+
+  One end clips over the shelf edge and the hook on the other end carries the small shelf. The model is customisable. The default shelf-clip opening is 17.7 mm (`clip_inner_depth`) deep and 28 mm (`clip_height`) high. Change `hook_facing` to turn the hook inward so it sits under the shelf.
+
+  Measure the shelf edge and adjust the clip opening before printing. Print on the flat profile side so the layers follow the shape of the hook.
+angles:
+  - {name: three-quarter, camera: [50, 0, 33], source: src/furdoszobaipolcrakampo.scad}
+  - {name: hook-profile, camera: [0, 0, 0], source: src/furdoszobaipolcrakampo.scad}
+  - {name: shelf-clip, camera: [63, 0, 206], source: src/furdoszobaipolcrakampo.scad}
+targets:
+  - {name: bathroom-shelf-hook, source: src/furdoszobaipolcrakampo.scad}
+source_paths:
+  - models/furdoszobaipolcrakampo/furdoszobaipolcrakampo.scad
+photos:
+  generated:
+    - docs/assets/photos/exported/three-quarter.png
+    - docs/assets/photos/exported/hook-profile.png
+    - docs/assets/photos/exported/shelf-clip.png
+  custom:
+    - docs/assets/photos/custom/PXL_0.png
+thumbnail: docs/assets/photos/custom/PXL_0.png

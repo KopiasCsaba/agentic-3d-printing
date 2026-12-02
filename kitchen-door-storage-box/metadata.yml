@@ -1,0 +1,25 @@
+name: Kitchen Door Storage Box
+summary: A slim hanging box with a scooped front rim and integrated keyholes for door mounting.
+tags: [kitchen, organizer, storage, door, parametric]
+description: |
+  I already had a box much like this one and wanted another, so I designed a similar one and printed it.
+
+  This box adds storage to the inside of a kitchen door. It has a flat mounting face, a lowered front rim for access, and integrated keyholes. The default outside dimensions are 254 mm (`top_width`) wide by 85 mm (`top_depth`) deep at the rim, 245 mm (`bottom_width`) wide by 78 mm (`bottom_depth`) deep at the base, and 95 mm (`height`) high. The model is customisable in OpenSCAD.
+
+  Print upright with the opening facing up.
+angles:
+  - {name: open-box, camera: [55, 0, 30], source: src/kitchen_door_box_v2.scad}
+  - {name: mounting-face, camera: [78, 0, 181], source: src/kitchen_door_box_v2.scad}
+  - {name: interior, camera: [18, 0, 0], source: src/kitchen_door_box_v2.scad}
+targets:
+  - {name: kitchen-door-box, source: src/kitchen_door_box_v2.scad}
+source_paths:
+  - models/20261113_kitchendoorbox/v2/kitchen_door_box_v2.scad
+photos:
+  generated:
+    - docs/assets/photos/exported/open-box.png
+    - docs/assets/photos/exported/mounting-face.png
+    - docs/assets/photos/exported/interior.png
+  custom:
+    - docs/assets/photos/custom/PXL_0.png
+thumbnail: docs/assets/photos/custom/PXL_0.png
