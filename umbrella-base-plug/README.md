@@ -29,6 +29,10 @@ calipers before printing. The plug is a press fit.
 
 - **Fill plug** · [3D view](stls/fill-plug.stl) · [Download STL](stls/fill-plug.stl?raw=true) · [SCAD](src/hole_plug.scad)
 
+## References
+
+- [Printables](<https://www.printables.com/model/1941075-umbrella-base-fill-plug>)
+
 <!-- model-navigation:start -->
 
 [← Previous](../trash-can-lid-pin/README.md)

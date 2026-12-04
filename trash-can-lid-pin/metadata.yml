@@ -18,6 +18,8 @@ targets:
 source_paths:
   - OLD/models/archive/Kukapin/kukapin.scad
   - OLD/models/archive/Kukapin/drawing.svg
+references:
+  - {label: Printables, url: 'https://www.printables.com/model/1941045-trash-can-lid-replacement-pin'}
 photos:
   generated:
     - docs/assets/photos/exported/shaft-and-shoulder.png

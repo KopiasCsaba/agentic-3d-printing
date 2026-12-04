@@ -17,6 +17,8 @@ angles:
   - {name: snap-ring-profile, camera: [0, 0, 15], source: src/mikrotik_hap_clip.scad}
 targets:
   - {name: router-pole-mount, source: src/mikrotik_hap_clip.scad}
+references:
+  - {label: Printables, url: 'https://www.printables.com/model/1941059-mikrotik-hap-lite-mount-for-an-ikea-tagarp-lamp'}
 photos:
   generated:
     - docs/assets/photos/exported/cradle-and-pole-clip.png

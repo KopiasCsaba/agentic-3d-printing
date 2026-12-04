@@ -31,6 +31,10 @@ toward the wall and its peg seats in the wall-screw counterbore.
 - **Wall bracket** · [3D view](stls/wall-bracket.stl) · [Download STL](stls/wall-bracket.stl?raw=true) · [SCAD](src/bracket50.scad)
 - **Snap on cover** · [3D view](stls/snap-on-cover.stl) · [Download STL](stls/snap-on-cover.stl?raw=true) · [SCAD](src/bracket50.scad)
 
+## References
+
+- [Printables](<https://www.printables.com/model/1941066-shelf-bracket-with-slide-on-cover>)
+
 <!-- model-navigation:start -->
 
 [← Previous](../refill-spool-adapter/README.md) · [Next →](../shelf-bracket-snap-in-cover/README.md)

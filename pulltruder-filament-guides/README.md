@@ -23,6 +23,8 @@ for the two positions.
 Choose the pair that fits your hardware. Each variant has its own STL and
 OpenSCAD source so you can adjust `tube_len` and `inner_d` for your setup.
 
+The editable OpenSCAD source requires BOSL2. Use the download and installation link below before previewing or rendering the source. The exported STLs are ready to slice.
+
 ## Print files
 
 [All STLs](stls/) · [All source files](src/)
@@ -31,6 +33,11 @@ OpenSCAD source so you can adjust `tube_len` and `inner_d` for your setup.
 - **Pulltruder output** · [3D view](stls/pulltruder-output.stl) · [Download STL](stls/pulltruder-output.stl?raw=true) · [SCAD](src/pulltruder_output.scad)
 - **Standard input** · [3D view](stls/standard-input.stl) · [Download STL](stls/standard-input.stl?raw=true) · [SCAD](src/input.scad)
 - **Standard output** · [3D view](stls/standard-output.stl) · [Download STL](stls/standard-output.stl?raw=true) · [SCAD](src/output.scad)
+
+## References
+
+- [Printables](<https://www.printables.com/model/1941063-pulltruder-filament-guides>)
+- [BOSL2 download and installation](<https://github.com/BelfrySCAD/BOSL2#installation>)
 
 <!-- model-navigation:start -->
 

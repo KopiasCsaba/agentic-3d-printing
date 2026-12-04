@@ -30,6 +30,8 @@ targets:
 source_paths:
   - models/shelfbracket/bracket_with_cover.scad
   - models/shelfbracket/Bracket 15mm.stl
+references:
+  - {label: Printables, url: 'https://www.printables.com/model/1941067-small-shelf-bracket-with-snap-in-screw-cover'}
 photos:
   generated:
     - docs/assets/photos/exported/bracket-and-cover.png

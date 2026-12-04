@@ -30,6 +30,10 @@ the window rail before printing.
 
 - **Socket hanger** · [3D view](stls/socket-hanger.stl) · [Download STL](stls/socket-hanger.stl?raw=true) · [SCAD](src/s_hook_for_socket.scad)
 
+## References
+
+- [Printables](<https://www.printables.com/model/1941070-sliding-window-power-strip-hanger>)
+
 <!-- model-navigation:start -->
 
 [← Previous](../sliding-window-box-fan-holder/README.md) · [Next →](../sofa-wall-spacer/README.md)

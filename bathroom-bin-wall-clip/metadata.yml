@@ -18,6 +18,8 @@ targets:
   - {name: wall-clip, source: src/fszkt.scad}
 source_paths:
   - OLD/models/archive/FurdoszobaiKukatarto/fszkt.scad
+references:
+  - {label: Printables, url: 'https://www.printables.com/model/1941049-bathroom-bin-wall-clip'}
 photos:
   generated:
     - docs/assets/photos/exported/mounting-pad-and-lip.png

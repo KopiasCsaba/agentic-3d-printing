@@ -13,6 +13,8 @@ targets:
   - {name: pipe-peg-clip, source: src/pipe_peg_clip.scad}
 source_paths:
   - models/konnektortarto/pipe_peg_clip.scad
+references:
+  - {label: Printables, url: 'https://www.printables.com/model/1941074-tagarp-pole-clip-with-keyhole-peg'}
 photos:
   generated:
     - docs/assets/photos/exported/three-quarter.png

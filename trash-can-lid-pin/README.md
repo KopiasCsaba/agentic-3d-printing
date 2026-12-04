@@ -30,6 +30,10 @@ Keep `drawing.svg` next to the OpenSCAD file when rendering.
 
 - **Replacement pin** · [3D view](stls/replacement-pin.stl) · [Download STL](stls/replacement-pin.stl?raw=true) · [SCAD](src/kukapin.scad)
 
+## References
+
+- [Printables](<https://www.printables.com/model/1941045-trash-can-lid-replacement-pin>)
+
 <!-- model-navigation:start -->
 
 [← Previous](../tagarp-pole-keyhole-clip/README.md) · [Next →](../umbrella-base-plug/README.md)

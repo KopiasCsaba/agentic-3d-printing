@@ -33,6 +33,10 @@ You can use mouse ears to keep the strap down on the print bed.
 - **Print plate** · [3D view](stls/print-plate.stl) · [Download STL](stls/print-plate.stl?raw=true) · [SCAD](src/teregetotarto-v6.scad)
 - **Fit coupon** · [3D view](stls/fit-coupon.stl) · [Download STL](stls/fit-coupon.stl?raw=true) · [SCAD](src/teregetotarto-v6.scad)
 
+## References
+
+- [Printables](<https://www.printables.com/model/1941055-drying-rack-weight>)
+
 <!-- model-navigation:start -->
 
 [← Previous](../draining-foot-riser/README.md) · [Next →](../dual-zero-gravity-chair-carrier/README.md)

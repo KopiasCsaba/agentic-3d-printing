@@ -33,6 +33,10 @@ the pieces side by side so both profiles are visible.
 - **Notched rail hook** · [3D view](stls/notched-rail-hook.stl) · [Download STL](stls/notched-rail-hook.stl?raw=true) · [SCAD](src/s_hook.scad)
 - **Corner support** · [3D view](stls/corner-support.stl) · [Download STL](stls/corner-support.stl?raw=true) · [SCAD](src/fentitarto.scad)
 
+## References
+
+- [Printables](<https://www.printables.com/model/1941069-sliding-window-box-fan-holder>)
+
 <!-- model-navigation:start -->
 
 [← Previous](../shelf-hook/README.md) · [Next →](../sliding-window-power-strip-hanger/README.md)

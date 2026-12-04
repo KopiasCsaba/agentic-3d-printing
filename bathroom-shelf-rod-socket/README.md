@@ -35,6 +35,10 @@ and cone removed so the screw heads can sit flush.
 - **Socket base with screw holes** · [3D view](stls/socket-base-with-screw-holes.stl) · [Download STL](stls/socket-base-with-screw-holes.stl?raw=true) · [SCAD](src/underside_socket_v3.scad)
 - **Threaded cone** · [3D view](stls/threaded-cone.stl) · [Download STL](stls/threaded-cone.stl?raw=true) · [SCAD](src/underside_socket_v3.scad)
 
+## References
+
+- [Printables](<https://www.printables.com/model/1941051-bathroom-shelf-rod-socket>)
+
 <!-- model-navigation:start -->
 
 [← Previous](../bathroom-bin-wall-clip/README.md) · [Next →](../better-nails-for-nailstack/README.md)

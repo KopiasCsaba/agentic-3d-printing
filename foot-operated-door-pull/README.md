@@ -22,6 +22,10 @@ The default plate assumes 3.5 mm (`under_door_clearance`) of under-door clearanc
 
 - **Door pull** · [3D view](stls/door-pull.stl) · [Download STL](stls/door-pull.stl?raw=true) · [SCAD](src/door-foot-opener.scad)
 
+## References
+
+- [Printables](<https://www.printables.com/model/1941057-foot-operated-door-pull>)
+
 <!-- model-navigation:start -->
 
 [← Previous](../dual-zero-gravity-chair-carrier/README.md) · [Next →](../kitchen-door-storage-box/README.md)

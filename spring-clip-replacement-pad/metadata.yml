@@ -19,6 +19,8 @@ targets:
   - {name: replacement-pad, source: src/tappancs_rounded.scad}
 source_paths:
   - OLD/models/archive/csipesztappancs/tappancs_rounded.scad
+references:
+  - {label: Printables, url: 'https://www.printables.com/model/1941072-spring-clip-replacement-pad'}
 photos:
   generated:
     - docs/assets/photos/exported/pivot-and-pad.png

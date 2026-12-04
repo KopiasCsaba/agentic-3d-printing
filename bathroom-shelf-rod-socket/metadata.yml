@@ -21,6 +21,8 @@ targets:
   - {name: threaded-cone, source: src/underside_socket_v3.scad, defines: {part: cone}}
 source_paths:
   - models/20261103_BathroomShelf/underside_socket_v3.scad
+references:
+  - {label: Printables, url: 'https://www.printables.com/model/1941051-bathroom-shelf-rod-socket'}
 photos:
   generated:
     - docs/assets/photos/exported/socket-and-cone.png

@@ -5,6 +5,8 @@ description: |
   I designed this for a custom pulltruder that I never ended up building. I finished the model anyway, so here it is in case someone can use it.
 
   Designed for a pulltruder build, the holder seats a NEMA 17 motor with its shaft vertical. In the customisable model, the default motor width is 42 mm (`motor_sz`), the sleeve is 38 mm (`sleeve_h`) tall, and the base flange has 4.5 mm (`mount_d`) clearance holes along its left, right, and rear edges. The sleeve has a front connector cutout.
+
+  The editable OpenSCAD source requires BOSL2. Use the download and installation link below before previewing or rendering the source. The exported STLs are ready to slice.
 angles:
   - {name: connector-and-base, camera: [57, 0, 332], source: src/nema17_vertical_holder_v3.scad}
   - {name: motor-pocket, camera: [17, 0, 12], source: src/nema17_vertical_holder_v3.scad}
@@ -13,6 +15,9 @@ targets:
   - {name: vertical-motor-holder, source: src/nema17_vertical_holder_v3.scad}
 source_paths:
   - models/filamentkeszites/pulltruderparts/nema17_vertical_holder_v3.scad
+references:
+  - {label: Printables, url: 'https://www.printables.com/model/1941064-nema-17-vertical-motor-holder'}
+  - {label: BOSL2 download and installation, url: 'https://github.com/BelfrySCAD/BOSL2#installation'}
 photos:
   generated:
     - docs/assets/photos/exported/connector-and-base.png

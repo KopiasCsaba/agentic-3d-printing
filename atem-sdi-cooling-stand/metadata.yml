@@ -20,6 +20,8 @@ targets:
   - {name: right-side-stand, source: src/assembly.scad, defines: {PART: fan_frame_R}}
 source_paths:
   - models/atem/atem_sdi_stand/assembly.scad
+references:
+  - {label: Printables, url: 'https://www.printables.com/model/1941054-atem-sdi-extreme-iso-cooling-stand'}
 photos:
   generated:
     - docs/assets/photos/exported/assembled.png

@@ -21,6 +21,8 @@ The organizer holds packets upright in a grid of rounded compartments. The defau
 
 Print upright with the compartments open at the top. The Printables release is dedicated to the public domain.
 
+The editable OpenSCAD source requires BOSL2. Use the download and installation link below before previewing or rendering the source. The exported STLs are ready to slice.
+
 ## Print files
 
 - **Kitchen packet organizer** · [3D view](stls/kitchen-packet-organizer.stl) · [Download STL](stls/kitchen-packet-organizer.stl?raw=true) · [SCAD](src/Kitchen_Organizer_New.scad)
@@ -29,6 +31,7 @@ Print upright with the compartments open at the top. The Printables release is d
 
 - [Printables](<https://www.printables.com/model/1712595-parametric-kitchen-packet-organizer>)
 - [Original Kitchen Packet Organizer by w00h](<https://www.printables.com/model/706552-kitchen-packet-organizer>)
+- [BOSL2 download and installation](<https://github.com/BelfrySCAD/BOSL2#installation>)
 
 <!-- model-navigation:start -->
 

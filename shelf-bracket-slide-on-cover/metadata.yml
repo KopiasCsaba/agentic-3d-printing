@@ -20,6 +20,8 @@ targets:
 source_paths:
   - models/20261103_BathroomShelf/bracket50.scad
 thumbnail: docs/assets/photos/custom/img.png
+references:
+  - {label: Printables, url: 'https://www.printables.com/model/1941066-shelf-bracket-with-slide-on-cover'}
 photos:
   generated:
     - docs/assets/photos/exported/bracket-and-cover.png

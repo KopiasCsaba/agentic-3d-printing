@@ -25,6 +25,10 @@ Print upright with the opening facing up.
 
 - **Kitchen door box** · [3D view](stls/kitchen-door-box.stl) · [Download STL](stls/kitchen-door-box.stl?raw=true) · [SCAD](src/kitchen_door_box_v2.scad)
 
+## References
+
+- [Printables](<https://www.printables.com/model/1941058-kitchen-door-storage-box>)
+
 <!-- model-navigation:start -->
 
 [← Previous](../foot-operated-door-pull/README.md) · [Next →](../kitchen-packet-organizer/README.md)

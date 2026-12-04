@@ -29,6 +29,10 @@ applying tape, and follow the tape manufacturer's surface and load guidance.
 
 - **Wall clip** · [3D view](stls/wall-clip.stl) · [Download STL](stls/wall-clip.stl?raw=true) · [SCAD](src/fszkt.scad)
 
+## References
+
+- [Printables](<https://www.printables.com/model/1941049-bathroom-bin-wall-clip>)
+
 <!-- model-navigation:start -->
 
 [← Previous](../atem-sdi-cooling-stand/README.md) · [Next →](../bathroom-shelf-rod-socket/README.md)

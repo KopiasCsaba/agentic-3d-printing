@@ -26,6 +26,10 @@ the source dimensions to check fit.
 
 - **Replacement pad** · [3D view](stls/replacement-pad.stl) · [Download STL](stls/replacement-pad.stl?raw=true) · [SCAD](src/tappancs_rounded.scad)
 
+## References
+
+- [Printables](<https://www.printables.com/model/1941072-spring-clip-replacement-pad>)
+
 <!-- model-navigation:start -->
 
 [← Previous](../sofa-wall-spacer/README.md) · [Next →](../szivbemarkolo-cookie-cutter/README.md)

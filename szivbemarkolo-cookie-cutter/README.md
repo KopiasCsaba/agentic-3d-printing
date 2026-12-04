@@ -27,6 +27,10 @@ Use at your own risk, not all 3D printers and not all filaments are suitable for
 - **Heart cutter** · [3D view](stls/heart-cutter.stl) · [Download STL](stls/heart-cutter.stl?raw=true) · [SCAD](src/CookieCutter2.scad)
 - **Excavator stamp** · [3D view](stls/excavator-stamp.stl) · [Download STL](stls/excavator-stamp.stl?raw=true) · [SCAD](src/CookieCutter2.scad)
 
+## References
+
+- [Printables](<https://www.printables.com/model/1941073-szivbemarkolo-cookie-cutter-and-excavator-stamp>)
+
 <!-- model-navigation:start -->
 
 [← Previous](../spring-clip-replacement-pad/README.md) · [Next →](../tagarp-pole-keyhole-clip/README.md)

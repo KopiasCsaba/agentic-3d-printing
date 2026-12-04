@@ -12,6 +12,8 @@ description: |
 
   Choose the pair that fits your hardware. Each variant has its own STL and
   OpenSCAD source so you can adjust `tube_len` and `inner_d` for your setup.
+
+  The editable OpenSCAD source requires BOSL2. Use the download and installation link below before previewing or rendering the source. The exported STLs are ready to slice.
 angles:
   - {name: four-guide-layout, camera: [62, 0, 16], source: src/preview.scad}
   - {name: bore-openings, camera: [28, 0, 15], source: src/preview.scad}
@@ -26,6 +28,9 @@ source_paths:
   - OLD/models/3dprintertweaks/pulltruder_output.scad
   - OLD/models/3dprintertweaks/input.scad
   - OLD/models/3dprintertweaks/output.scad
+references:
+  - {label: Printables, url: 'https://www.printables.com/model/1941063-pulltruder-filament-guides'}
+  - {label: BOSL2 download and installation, url: 'https://github.com/BelfrySCAD/BOSL2#installation'}
 photos:
   generated:
     - docs/assets/photos/exported/four-guide-layout.png

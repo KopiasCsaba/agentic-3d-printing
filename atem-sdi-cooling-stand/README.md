@@ -29,6 +29,10 @@ The previews show reference geometry for the switcher, fans, and hardware. Measu
 - **Left side stand** · [3D view](stls/left-side-stand.stl) · [Download STL](stls/left-side-stand.stl?raw=true) · [SCAD](src/assembly.scad)
 - **Right side stand** · [3D view](stls/right-side-stand.stl) · [Download STL](stls/right-side-stand.stl?raw=true) · [SCAD](src/assembly.scad)
 
+## References
+
+- [Printables](<https://www.printables.com/model/1941054-atem-sdi-extreme-iso-cooling-stand>)
+
 <!-- model-navigation:start -->
 
 [Next →](../bathroom-bin-wall-clip/README.md)

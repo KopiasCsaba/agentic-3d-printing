@@ -7,6 +7,8 @@ description: |
   The T-shaped bracket holds two small communion cups that hang through its horizontal arm. The default openings are 24.5 mm (`cup_d`) in diameter and 40 mm (`cup_spacing`) apart on centre. Four countersunk 4.5 mm (`screw_d`) clearance holes let you fasten the back plate to a suitable board with flat-head screws.
 
   The model is customisable in OpenSCAD. Measure the cup where it will rest against the rounded openings, then adjust the hole diameter and spacing as needed.
+
+  The editable OpenSCAD source requires BOSL2. Use the download and installation link below before previewing or rendering the source. The exported STLs are ready to slice.
 angles:
   - {name: mounted-view, camera: [52, 0, 214], source: src/cup_holder_v2.scad}
   - {name: cup-openings, camera: [15, 0, 170], source: src/cup_holder_v2.scad}
@@ -15,6 +17,9 @@ targets:
   - {name: two-cup-holder, source: src/cup_holder_v2.scad}
 source_paths:
   - models/cup/cup_holder_v2.scad
+references:
+  - {label: Printables, url: 'https://www.printables.com/model/1941052-two-cup-communion-holder'}
+  - {label: BOSL2 download and installation, url: 'https://github.com/BelfrySCAD/BOSL2#installation'}
 photos:
   generated:
     - docs/assets/photos/exported/mounted-view.png

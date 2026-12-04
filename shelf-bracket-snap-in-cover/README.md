@@ -37,6 +37,10 @@ Use it at your own risk, make sure you know what you are doing before putting lo
 - **Grooved bracket** · [3D view](stls/grooved-bracket.stl) · [Download STL](stls/grooved-bracket.stl?raw=true) · [SCAD](src/bracket_with_cover.scad)
 - **Snap in cover** · [3D view](stls/snap-in-cover.stl) · [Download STL](stls/snap-in-cover.stl?raw=true) · [SCAD](src/bracket_with_cover.scad)
 
+## References
+
+- [Printables](<https://www.printables.com/model/1941067-small-shelf-bracket-with-snap-in-screw-cover>)
+
 <!-- model-navigation:start -->
 
 [← Previous](../shelf-bracket-slide-on-cover/README.md) · [Next →](../shelf-hook/README.md)

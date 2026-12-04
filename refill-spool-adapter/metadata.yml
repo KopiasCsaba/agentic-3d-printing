@@ -14,6 +14,8 @@ description: |
   and the width of your assembled stack before printing.
   Staggered barrel windows save material, and finger scallops give the nut a
   grip. Print one barrel and one nut.
+
+  The editable OpenSCAD source requires BOSL2. Use the download and installation link below before previewing or rendering the source. The exported STLs are ready to slice.
 angles:
   - {name: barrel-and-nut, camera: [62, 0, 18], source: src/refiller_v3.scad, defines: {part: layout}}
   - {name: perforations, camera: [78, 0, 338], source: src/refiller_v3.scad, defines: {part: layout}}
@@ -27,6 +29,9 @@ targets:
     defines: {part: nut}
 source_paths:
   - models/refill/refiller_v3.scad
+references:
+  - {label: Printables, url: 'https://www.printables.com/model/1941065-refill-spool-adapter'}
+  - {label: BOSL2 download and installation, url: 'https://github.com/BelfrySCAD/BOSL2#installation'}
 photos:
   generated:
     - docs/assets/photos/exported/barrel-and-nut.png

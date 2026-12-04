@@ -22,6 +22,8 @@ targets:
 source_paths:
   - models/kispolc_allvanyra/shelf.scad
   - models/kispolc_allvanyra/shelf_larger.scad
+references:
+  - {label: Printables, url: 'https://www.printables.com/model/1941061-snap-on-shelf-for-a-plant-stand'}
 photos:
   generated:
     - docs/assets/photos/exported/large-lattice.png

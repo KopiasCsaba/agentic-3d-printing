@@ -35,6 +35,8 @@ Notes:
 * Just for fun i have added some texture to the middle part with [bumpmesh.com](https://bumpmesh.com), but recent orca slicer can do similar now i think as well.
 * If i were printing it again, i'd print a less thick grip part, as this turned out to be a bit thick, its not as easy to hold due to that. So feel free to adjust.
 
+The editable OpenSCAD source requires BOSL2. Use the download and installation link below before previewing or rendering the source. The exported STLs are ready to slice.
+
 ## Print files
 
 [All STLs](stls/) · [All source files](src/)
@@ -43,6 +45,11 @@ Notes:
 - **Grip** · [3D view](stls/grip.stl) · [Download STL](stls/grip.stl?raw=true) · [SCAD](src/carrier.scad)
 - **Snap fit coupon** · [3D view](stls/snap-fit-coupon.stl) · [Download STL](stls/snap-fit-coupon.stl?raw=true) · [SCAD](src/carrier.scad)
 - **Thread fit coupon** · [3D view](stls/thread-fit-coupon.stl) · [Download STL](stls/thread-fit-coupon.stl?raw=true) · [SCAD](src/thread-fit.scad)
+
+## References
+
+- [Printables](<https://www.printables.com/model/1941056-dual-zero-gravity-chair-carrier>)
+- [BOSL2 download and installation](<https://github.com/BelfrySCAD/BOSL2#installation>)
 
 <!-- model-navigation:start -->
 

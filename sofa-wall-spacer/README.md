@@ -30,6 +30,10 @@ the supplied orientation.
 
 - **Sofa wall spacer** · [3D view](stls/sofa-wall-spacer.stl) · [Download STL](stls/sofa-wall-spacer.stl?raw=true) · [SCAD](src/sofadi_v4.scad)
 
+## References
+
+- [Printables](<https://www.printables.com/model/1941071-sofa-wall-spacer>)
+
 <!-- model-navigation:start -->
 
 [← Previous](../sliding-window-power-strip-hanger/README.md) · [Next →](../spring-clip-replacement-pad/README.md)

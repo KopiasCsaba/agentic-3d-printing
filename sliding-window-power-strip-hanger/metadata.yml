@@ -20,6 +20,8 @@ targets:
   - {name: socket-hanger, source: src/s_hook_for_socket.scad}
 source_paths:
   - models/ventillatorablakbantarto/s_hook_for_socket.scad
+references:
+  - {label: Printables, url: 'https://www.printables.com/model/1941070-sliding-window-power-strip-hanger'}
 photos:
   generated:
     - docs/assets/photos/exported/peg-and-hook.png

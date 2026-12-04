@@ -29,6 +29,10 @@ the router housing before printing.
 
 - **Router pole mount** · [3D view](stls/router-pole-mount.stl) · [Download STL](stls/router-pole-mount.stl?raw=true) · [SCAD](src/mikrotik_hap_clip.scad)
 
+## References
+
+- [Printables](<https://www.printables.com/model/1941059-mikrotik-hap-lite-mount-for-an-ikea-tagarp-lamp>)
+
 <!-- model-navigation:start -->
 
 [← Previous](../kitchen-packet-organizer/README.md) · [Next →](../plant-stand-snap-on-shelf/README.md)

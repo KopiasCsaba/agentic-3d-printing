@@ -24,6 +24,10 @@ The clip snaps around the lamp pole and carries a mushroom-shaped mounting peg f
 
 - **Pipe peg clip** · [3D view](stls/pipe-peg-clip.stl) · [Download STL](stls/pipe-peg-clip.stl?raw=true) · [SCAD](src/pipe_peg_clip.scad)
 
+## References
+
+- [Printables](<https://www.printables.com/model/1941074-tagarp-pole-clip-with-keyhole-peg>)
+
 <!-- model-navigation:start -->
 
 [← Previous](../szivbemarkolo-cookie-cutter/README.md) · [Next →](../trash-can-lid-pin/README.md)

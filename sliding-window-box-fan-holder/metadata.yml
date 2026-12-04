@@ -22,6 +22,8 @@ targets:
 source_paths:
   - models/ventillatorablakbantarto/s_hook.scad
   - models/ventillatorablakbantarto/fentitarto.scad
+references:
+  - {label: Printables, url: 'https://www.printables.com/model/1941069-sliding-window-box-fan-holder'}
 photos:
   generated:
     - docs/assets/photos/exported/hook-and-corner-support.png

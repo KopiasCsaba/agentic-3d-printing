@@ -16,6 +16,8 @@ angles:
 targets:
   - {name: heart-cutter, source: src/CookieCutter2.scad, defines: {part: cutter}}
   - {name: excavator-stamp, source: src/CookieCutter2.scad, defines: {part: stamp}}
+references:
+  - {label: Printables, url: 'https://www.printables.com/model/1941073-szivbemarkolo-cookie-cutter-and-excavator-stamp'}
 photos:
   generated:
     - docs/assets/photos/exported/cutter-and-stamp.png

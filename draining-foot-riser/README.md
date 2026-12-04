@@ -25,6 +25,10 @@ Anchor the furniture to the wall with a suitable furniture anchor. Check that th
 
 - **Shelf foot riser** · [3D view](stls/shelf-foot-riser.stl) · [Download STL](stls/shelf-foot-riser.stl?raw=true) · [SCAD](src/labtarto_v2.scad)
 
+## References
+
+- [Printables](<https://www.printables.com/model/1941053-draining-foot-riser>)
+
 <!-- model-navigation:start -->
 
 [← Previous](../communion-cup-holder/README.md) · [Next →](../drying-rack-weight/README.md)

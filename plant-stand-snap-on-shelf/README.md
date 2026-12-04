@@ -36,6 +36,10 @@ Place the smooth top face on the print bed so the ribs and clips grow upwards.
 - **Shelf small** · [3D view](stls/shelf-small.stl) · [Download STL](stls/shelf-small.stl?raw=true) · [SCAD](src/shelf.scad)
 - **Shelf large** · [3D view](stls/shelf-large.stl) · [Download STL](stls/shelf-large.stl?raw=true) · [SCAD](src/shelf_larger.scad)
 
+## References
+
+- [Printables](<https://www.printables.com/model/1941061-snap-on-shelf-for-a-plant-stand>)
+
 <!-- model-navigation:start -->
 
 [← Previous](../mikrotik-hap-lite-tagarp-mount/README.md) · [Next →](../poop-gate/README.md)

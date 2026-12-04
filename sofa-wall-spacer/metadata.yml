@@ -19,6 +19,8 @@ targets:
   - {name: sofa-wall-spacer, source: src/sofadi_v4.scad}
 source_paths:
   - models/sofadist/sofadi_v4.scad
+references:
+  - {label: Printables, url: 'https://www.printables.com/model/1941071-sofa-wall-spacer'}
 photos:
   generated:
     - docs/assets/photos/exported/foot-pocket.png

@@ -29,12 +29,19 @@ and the width of your assembled stack before printing.
 Staggered barrel windows save material, and finger scallops give the nut a
 grip. Print one barrel and one nut.
 
+The editable OpenSCAD source requires BOSL2. Use the download and installation link below before previewing or rendering the source. The exported STLs are ready to slice.
+
 ## Print files
 
 [All STLs](stls/)
 
 - **Threaded barrel** · [3D view](stls/threaded-barrel.stl) · [Download STL](stls/threaded-barrel.stl?raw=true) · [SCAD](src/refiller_v3.scad)
 - **Scalloped nut** · [3D view](stls/scalloped-nut.stl) · [Download STL](stls/scalloped-nut.stl?raw=true) · [SCAD](src/refiller_v3.scad)
+
+## References
+
+- [Printables](<https://www.printables.com/model/1941065-refill-spool-adapter>)
+- [BOSL2 download and installation](<https://github.com/BelfrySCAD/BOSL2#installation>)
 
 <!-- model-navigation:start -->
 

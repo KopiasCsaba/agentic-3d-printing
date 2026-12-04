@@ -21,9 +21,16 @@ One end clips over the shelf edge and the hook on the other end carries the smal
 
 Measure the shelf edge and adjust the clip opening before printing. Print on the flat profile side so the layers follow the shape of the hook.
 
+The editable OpenSCAD source requires BOSL2. Use the download and installation link below before previewing or rendering the source. The exported STLs are ready to slice.
+
 ## Print files
 
 - **Bathroom shelf hook** · [3D view](stls/bathroom-shelf-hook.stl) · [Download STL](stls/bathroom-shelf-hook.stl?raw=true) · [SCAD](src/furdoszobaipolcrakampo.scad)
+
+## References
+
+- [Printables](<https://www.printables.com/model/1941068-shelf-hook>)
+- [BOSL2 download and installation](<https://github.com/BelfrySCAD/BOSL2#installation>)
 
 <!-- model-navigation:start -->
 

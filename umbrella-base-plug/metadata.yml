@@ -19,6 +19,8 @@ targets:
   - {name: fill-plug, source: src/hole_plug.scad}
 source_paths:
   - models/viztartalyplug/hole_plug.scad
+references:
+  - {label: Printables, url: 'https://www.printables.com/model/1941075-umbrella-base-fill-plug'}
 photos:
   generated:
     - docs/assets/photos/exported/press-fit-underside.png

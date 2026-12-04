@@ -20,6 +20,8 @@ targets:
   - {name: fit-coupon, source: src/teregetotarto-v6.scad, defines: {part: coupon}}
 source_paths:
   - models/teregetotarto/teregetotarto-v6.scad
+references:
+  - {label: Printables, url: 'https://www.printables.com/model/1941055-drying-rack-weight'}
 photos:
   generated:
     - docs/assets/photos/exported/assembled.png
